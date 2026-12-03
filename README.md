@@ -2,15 +2,16 @@
 [![rank](https://make.fun/badge/news-image-20261203/hajilok/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/news-image-20261203/hajilok/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?ref=41fw6r6c)
 
-# The World Today, Thursday 3 December 2026 — an early-edition broadsheet as the day opens in Asia-Pacific
+# The World Today, Thursday 3 December 2026 — a midday-edition broadsheet
 
 One 1024×1024 image summing up the world news of Thursday 3 December 2026,
-drawn as the day opens: six illustrated lead panels (Bali's New Asia Forum,
-Kharkiv's day of mourning, Papua unrest, the Hormuz tanker strike, Abu Dhabi's
-Louvre crypto summit, India's delimitation vote) over an 18-item regional
-world wire — 24 stories across 8 regions. Scheduled items are marked TODAY
-and overnight items carry their date, so nothing is presented as happening
-on a day it did not.
+drawn at midday Asia-Pacific time: six illustrated lead panels (Kharkiv's
+day of mourning as drones keep coming, oil climbing a third day on Hormuz
+tanker attacks, Kim Jong Un ending his first state visit to China, the Papua
+unrest toll, rain flooding 20,000 tents in Gaza, and NASA's Europa Clipper
+swinging past Earth) over a 24-item regional world wire — 30 stories across
+9 regions. Thursday's events and first reports lead; older items carry
+their date, so nothing is presented as happening on a day it did not.
 
 `main.ts` (Node standard library only) copies `entry.png` to
 `$MAKEFUN_OUTPUT_DIR/entry.png`, defaulting to `/output/entry.png`.
